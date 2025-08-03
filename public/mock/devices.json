@@ -1,0 +1,42 @@
+[
+  { 
+    "id": "pharma001", 
+    "name": "Device A", 
+    "location": "Central Pharmacy",
+    "gps": { "lat": 28.6139, "lng": 77.2090 },
+    "status": "online",
+    "lastPing": "2025-08-03T12:05:00Z"
+  },
+  { 
+    "id": "pharma002", 
+    "name": "Device B", 
+    "location": "North District Hospital",
+    "gps": { "lat": 28.7041, "lng": 77.1025 },
+    "status": "online",
+    "lastPing": "2025-08-03T12:03:00Z"
+  },
+  { 
+    "id": "pharma003", 
+    "name": "Device C", 
+    "location": "East Community Clinic",
+    "gps": { "lat": 28.6292, "lng": 77.2789 },
+    "status": "online",
+    "lastPing": "2025-08-03T12:01:00Z"
+  },
+  { 
+    "id": "pharma004", 
+    "name": "Device D", 
+    "location": "South Medical Center",
+    "gps": { "lat": 28.5355, "lng": 77.2410 },
+    "status": "offline",
+    "lastPing": "2025-08-03T10:45:00Z"
+  },
+  { 
+    "id": "pharma005", 
+    "name": "Device E", 
+    "location": "West Health Post",
+    "gps": { "lat": 28.6129, "lng": 77.1575 },
+    "status": "offline",
+    "lastPing": "2025-08-03T09:30:00Z"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Dr. Meera", "online": true, "specialty": "Cardiology", "patients": 24, "rating": 4.8, "image": "/avatars/shadcn.jpg" },
+  { "id": 2, "name": "Dr. Raj", "online": false, "specialty": "Dermatology", "patients": 18, "rating": 4.6, "image": "/avatars/shadcn.jpg" },
+  { "id": 3, "name": "Dr. Sarah", "online": true, "specialty": "Neurology", "patients": 31, "rating": 4.9, "image": "/avatars/shadcn.jpg" },
+  { "id": 4, "name": "Dr. Michael", "online": true, "specialty": "Pediatrics", "patients": 27, "rating": 4.7, "image": "/avatars/shadcn.jpg" },
+  { "id": 5, "name": "Dr. Priya", "online": false, "specialty": "Orthopedics", "patients": 22, "rating": 4.5, "image": "/avatars/shadcn.jpg" }
+]

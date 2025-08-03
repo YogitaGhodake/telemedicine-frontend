@@ -1,0 +1,52 @@
+[
+  { 
+    "id": 1, 
+    "doctorId": 1, 
+    "deviceId": "pharma001", 
+    "patientName": "John Smith", 
+    "startTime": "2025-08-03T10:00:00Z", 
+    "endTime": null, 
+    "status": "active", 
+    "symptoms": "Chest pain, shortness of breath"
+  },
+  { 
+    "id": 2, 
+    "doctorId": 3, 
+    "deviceId": "pharma002", 
+    "patientName": "Emily Johnson", 
+    "startTime": "2025-08-03T09:30:00Z", 
+    "endTime": null, 
+    "status": "active", 
+    "symptoms": "Severe headache, dizziness"
+  },
+  { 
+    "id": 3, 
+    "doctorId": 4, 
+    "deviceId": "pharma003", 
+    "patientName": "Aiden Williams", 
+    "startTime": "2025-08-03T08:45:00Z", 
+    "endTime": null, 
+    "status": "active", 
+    "symptoms": "Fever, cough"
+  },
+  { 
+    "id": 4, 
+    "doctorId": 2, 
+    "deviceId": "pharma004", 
+    "patientName": "Sophia Brown", 
+    "startTime": "2025-08-02T14:15:00Z", 
+    "endTime": "2025-08-02T14:45:00Z", 
+    "status": "completed", 
+    "symptoms": "Skin rash, itching"
+  },
+  { 
+    "id": 5, 
+    "doctorId": 5, 
+    "deviceId": "pharma005", 
+    "patientName": "Liam Davis", 
+    "startTime": "2025-08-02T11:30:00Z", 
+    "endTime": "2025-08-02T12:00:00Z", 
+    "status": "completed", 
+    "symptoms": "Joint pain, swelling"
+  }
+]
